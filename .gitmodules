@@ -1,0 +1,3 @@
+[submodule "deps/nested"]
+	path = deps/nested
+	url = https://github.com/GabinL21/hunter-sub-nested.git
